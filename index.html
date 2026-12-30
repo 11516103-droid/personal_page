@@ -51,6 +51,22 @@
     }
     header::before { left: -115px; top: 30px; }
     header::after { right: -115px; bottom: 5px; }
+    .life-quote {
+      margin: 0 auto 26px;
+      color: #dfbd83;
+      font-size: clamp(16px, 3vw, 21px);
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-shadow: 0 2px 12px rgba(197,163,106,.18);
+      animation: rotate-vent-center 1.2s cubic-bezier(.25,.46,.45,.94) both;
+    }
+    @keyframes rotate-vent-center {
+      0% { transform: rotate(-360deg); opacity: 0; }
+      100% { transform: rotate(0); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .life-quote { animation: none; }
+    }
     .avatar {
       display: block;
       width: 116px;
@@ -143,6 +159,7 @@
 <body>
   <div class="topline"></div>
   <header>
+    <p class="life-quote">人生只有一次，勇敢去做自己想要的</p>
     <img class="avatar" src="profile.JPG" alt="周怡汝的個人頭像">
     <div class="eyebrow">PERSONAL PROFILE · 2026</div>
     <h1>周怡汝</h1>
