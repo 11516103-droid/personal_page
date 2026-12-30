@@ -51,6 +51,17 @@
     }
     header::before { left: -115px; top: 30px; }
     header::after { right: -115px; bottom: 5px; }
+    .avatar {
+      display: block;
+      width: 116px;
+      height: 116px;
+      margin: 0 auto 22px;
+      border: 3px solid var(--gold);
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center;
+      box-shadow: 0 0 0 6px rgba(197,163,106,.14);
+    }
     .eyebrow {
       color: var(--gold);
       font: 600 12px/1.5 "Playfair Display", serif;
@@ -132,6 +143,7 @@
 <body>
   <div class="topline"></div>
   <header>
+    <img class="avatar" src="profile.JPG" alt="周怡汝的個人頭像">
     <div class="eyebrow">PERSONAL PROFILE · 2026</div>
     <h1>周怡汝</h1>
     <div class="english-name">MY STORY · MY OWN RHYTHM</div>
